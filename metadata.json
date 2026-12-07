@@ -1,0 +1,6 @@
+{
+  "name": "My Closet Brazil",
+  "description": "Boutique feminina de alto padrão com curadoria exclusiva de alfaiataria, vestidos e atendimento consultivo via WhatsApp na Rua Raimundo Santana, 416.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
